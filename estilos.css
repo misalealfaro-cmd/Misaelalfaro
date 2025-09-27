@@ -1,0 +1,219 @@
+*{
+    margin: 10px;
+}
+body{
+    background-image: url(image/fondo.jpg);
+}
+
+
+hr{
+    height: 2px;
+    ;
+    background-color: black;    
+}
+
+header .cabecera{
+    display: flex;
+    justify-content: space-between;
+}
+
+.image  { 
+    border-radius: 100%;
+    margin: 40px;
+}
+
+.cabecera h1{
+
+    color: rgb(81, 171, 255);
+    background-color:white;
+    margin: 80px;
+    height: 60px;   
+    font-size: 60px;
+    text-shadow: 8px 20px 20px rgb(144, 144, 144);
+}
+
+.desarrollado{
+    text-align: end;
+    margin: 30px;
+    padding:2px ;
+}
+
+
+.parrafo1 {
+    font-size: 26px;    
+    padding:14px;
+
+}
+
+.contenedor1{
+    margin: 25px;
+    border: solid 4px black;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around
+    
+}
+
+.block1{
+    background-color: rgb(255, 248, 239);
+    border: solid 2px black;
+    text-align: center;
+    
+}
+ 
+.block1 h1{
+    text-align: center;
+    background-color: orangered;
+    color: white;
+    padding: 9px;
+    width: 350px;
+}
+
+.block1 p{
+    font-size: 24px;
+    width: 350px;
+    text-align: justify;
+}
+
+.block2{
+    border: solid 2px black;
+    background-color: rgb(235, 235, 252);
+    text-align: center;
+
+}
+
+.block2 h1{
+    color: white;
+    text-align: center;
+    background-color: blue;
+    padding: 9px;
+    width: 350px;
+
+}
+
+.block2 p{
+    font-size: 24px;
+    width: 350px;
+    text-align: justify;
+}
+
+
+
+.block3{
+    border: solid 2px black;
+    background-color: rgb(239, 255, 239);
+    text-align: center;
+    height: 650px;
+
+}
+
+.block3 h1{
+    color: white;
+    text-align: center;
+    background-color: rgb(55, 163, 55);
+    padding: 9px;
+    width: 350px;
+}
+
+.block3 p{
+    font-size: 24px;
+    width: 350px;
+    text-align: justify;
+}
+ 
+/*SEPARACION    */
+
+.contenedor2{
+    border: solid 4px black;
+    display: flex;
+    justify-content: space-around;
+}
+
+.bloque1 {
+    border: solid 2px black;
+    text-align: center;
+    background-color: rgb(255, 248, 239);
+}
+
+.bloque1 h1{
+    text-align: center;
+    background-color: orangered;
+    color: white;
+    padding: 9px;
+    width: 350px;
+}
+
+.bloque1 p{
+    font-size: 28px;
+    width: 350px;
+    text-align: justify;
+}
+
+.bloque2{
+    border: solid 2px black;
+    background-color: rgb(235, 235, 252);
+    text-align: center;
+}
+
+.bloque2 h1{
+    color: white;
+    text-align: center;
+    background-color: blue;
+    padding: 9px;
+    width: 350px;
+
+}
+
+.bloque2 p{
+    font-size: 28px;
+    width: 350px;
+    text-align: justify;
+}
+
+
+.bloque3{
+    border: solid 2px black;
+    background-color: rgb(239, 255, 239);
+    text-align: center;
+}
+
+
+.bloque3 h1{
+    color: white;
+    text-align: center;
+    background-color: rgb(55, 163, 55);
+    padding: 9px;
+    width: 350px;
+}
+
+.bloque3 p{
+    font-size: 28px;
+    width: 350px;
+    text-align: justify;
+}
+
+/*SEPARACION*/
+.casa{
+
+    text-align: center;
+}
+
+.casa img{
+    border: solid  ;
+    box-shadow: 23px 20px 20px lightslategray;
+}
+
+/**/
+.pie{
+    padding: 20px;
+}
+
+.piedepagina{
+    background-color: white;
+    font-size: 24px;
+    text-align: center;
+    padding: 40px;
+    margin: 40px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px 10px rgb(147, 147, 147);
+}
